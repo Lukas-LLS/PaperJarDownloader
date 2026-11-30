@@ -1,4 +1,4 @@
-val ktorVersion = "3.6.1"
+val ktorVersion = "3.6.2"
 val apolloVersion = "5.2.0"
 val logbackVersion = "1.6.8"
 val slf4jVersion = "2.0.20"
